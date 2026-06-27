@@ -1,0 +1,54 @@
+body{
+    background:#f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar{
+    background: linear-gradient(90deg,#0d6efd,#0a58ca);
+}
+
+.card-custom{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.page-title{
+    font-weight:bold;
+    color:#0d6efd;
+}
+
+.btn-action{
+    border-radius:20px;
+    padding:8px 20px;
+}
+
+.table{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#0d6efd;
+    color:white;
+}
+
+.stats-card{
+    border:none;
+    border-radius:15px;
+    color:white;
+    padding:20px;
+}
+
+.bg-client{
+    background:linear-gradient(135deg,#4e73df,#224abe);
+}
+
+.bg-produit{
+    background:linear-gradient(135deg,#1cc88a,#13855c);
+}
+
+.bg-commande{
+    background:linear-gradient(135deg,#f6c23e,#dda20a);
+}
